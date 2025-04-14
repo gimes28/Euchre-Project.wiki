@@ -67,6 +67,7 @@ Gabe Imes Hours
 * (16) Gabe - Develop database and data storage tables
 * (14) Gabe - Develop probability calculations from database tables
 * (5) Whole team - Validate working model for initial euchre game
+
 Total Hours = 49
 
 Travis Hurst Hours
@@ -77,6 +78,7 @@ Travis Hurst Hours
 * (8) Travis - Design and specify application user actions
 * (24) Travis - Develop application user interface(euchre game only)
 * (5) Whole team - Validate working model for initial euchre game(front-end game play)
+
 Total Hours = 51
 
 Simon Feist Hours
@@ -87,6 +89,7 @@ Simon Feist Hours
 * (8) Simon - Design and specify admin view of application
 * (24) Simon - Develop AI/automated bot for initial euchre game
 * (5) Whole team - Validate working model for initial euchre game
+
 Total Hours = 51
 
 ### Spring Semester Hours
@@ -96,6 +99,7 @@ Gabe Imes Hours
 * (12) Gabe - Validate correct data returned from database to user interface
 * (12) Gabe - Refine AI/automated bot actions to increase probablility outcomes
 * (7) Simon - Refine admin view to give more value to data
+
 Total Hours = 51
 
 Travis Hurst Hours
@@ -103,6 +107,7 @@ Travis Hurst Hours
 * (8) Travis - Develop admin view for application with views of relevant data
 * (16) Travis - Develop overlay for probability calculations
 * (10) Travis - Refine user interface to include additional features
+
 Total Hours = 54
 
 Simon Feist Hours
@@ -111,6 +116,7 @@ Simon Feist Hours
 * (10) Simon - Validate correctness of AI / automated bot actions for initial euchre game
 * (12) Simon - Refine AI/automated bot actions to increase probablility outcomes
 * (14) Simon - Refine admin view to give more value to data
+
 Total Hours = 54
 
 [Link to Time Effort Matrix](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/4.%20Project%20Tasks%20Timeline/Time_Effort_Milestone.xlsx)
