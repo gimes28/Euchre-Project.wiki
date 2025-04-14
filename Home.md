@@ -58,6 +58,20 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ## 8. Summary of Hours and Justification
 
+### Fall Semester Hours
+[Gabe Imes Hours]()
+
+[Travis Hurst Hours]()
+
+[Simon Feist Hours]()
+
+### Spring Semester Hours
+[Gabe Imes Hours]()
+
+[Travis Hurst Hours]()
+
+[Simon Feist Hours]()
+
 ## 9. Budget
 
 [Budget](https://github.com/gimes28/Euchre-Project/blob/main/9.%20Budget/budget.md)
