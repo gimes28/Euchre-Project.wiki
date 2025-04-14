@@ -25,11 +25,11 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ## 3. Test Plan and Results
 
+[Test Plan Specifications](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/10.%20Test%20Plan/Test%20Plan.docx)
+
 ## 4. User Manual
 
 [User Manual and Documentation](https://github.com/gimes28/Euchre-Project/blob/main/App/euchreapp/APPSTART.md)
-
-[Timeline and Effort Matrix](https://github.com/gimes28/Euchre-Project/blob/main/4.%20Project%20Tasks%20Timeline/Time_Effort_Milestone.xlsx)
 
 ## 5. Spring Final PPT Presentation
 
@@ -37,6 +37,7 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ## 6. Final Expo Poster
 
+[CEAS Expo Poster](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/6.%20PPT%20Slideshow/Senior_Design_EXPO_Poster.pptx)
 
 ## 7. Self-Assessment Essays
 
@@ -49,6 +50,12 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ### Spring Semester Assessments
 
+[Gabe Imes Self-Assessment Essay](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/7.%20Self%20Assessment%20and%20Contract/Self%20Assessment%20-%20%20Gabriel%20Imes.docx)
+
+[Travis Hurst Self-Assessment Essay]()
+
+[Simon Feist Self-Assessment Essay]()
+
 ## 8. Summary of Hours and Justification
 
 ## 9. Budget
@@ -56,14 +63,16 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 [Budget](https://github.com/gimes28/Euchre-Project/blob/main/9.%20Budget/budget.md)
 
 ## 10. Appendix
-[Repository]()
+[Repository](https://github.com/gimes28/Euchre-Project/tree/main/App/euchreapp)
 
 [Design Diagrams](https://github.com/gimes28/Euchre-Project/tree/main/3.%20User%20Stories%20Design%20Diagrams)
 
-[Self-Assessment's and Team Contract](https://github.com/gimes28/Euchre-Project/tree/main/7.%20Self%20Assessment%20and%20Contract)
+[Self-Assessments and Team Contract](https://github.com/gimes28/Euchre-Project/tree/main/7.%20Self%20Assessment%20and%20Contract)
 
 [Professional Biographies](https://github.com/gimes28/Euchre-Project/tree/main/8.%20Professional%20Biography%20Files)
 
 [Project Tasks & Timelines](https://github.com/gimes28/Euchre-Project/tree/main/4.%20Project%20Tasks%20Timeline)
 
 [Data Flow Diagram](https://github.com/gimes28/Euchre-Project/blob/main/3.%20User%20Stories%20Design%20Diagrams/Senior_Project_Data_Flow.png)
+
+[Feature Impact Graph of RandomForest Model](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/6.%20PPT%20Slideshow/Feature_Impact_Graph.png)
