@@ -12,14 +12,12 @@
 9. Budget
 10. Appendix
 
-## 1. Team names and Project Abstract
+## 1. Project Description
 
 ### Team members
  - Gabriel Imes: [imesgw@mail.uc.edu](imesgw@mail.uc.edu)
  - Travis Hurst: [hurstts@mail.uc.edu](hurstts@mail.uc.edu)
  - Simon Feist: [feistsp@mail.uc.edu](feistsp@mail.uc.edu)
-
-## 1. Project Description
 
 Our project is a Euchre game web application designed to enhance the user gameplay with data-driven insights based on historical probabilities and current gameplay information. The web app has a user-friendly interface that allows players of all skillsets to utilize the data provided to make an informed decision. Using data analysis techniques, the program continuously analyzes card distribution and player actions to recommend optimal moves before the user plays a card. This application also features an AI-powered bot that plays against and with the user playing the best move available. This application aims to improve both the user's strategic understanding of Euchre and their winning potential through data-focused guidance.
 
@@ -29,7 +27,7 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ## 4. User Manual
 
-[Project Tasks List](https://github.com/gimes28/Euchre-Project/blob/main/4.%20Project%20Tasks%20Timeline/Tasklist.md)
+[User Manual and Documentation](https://github.com/gimes28/Euchre-Project/blob/main/App/euchreapp/APPSTART.md)
 
 [Timeline and Effort Matrix](https://github.com/gimes28/Euchre-Project/blob/main/4.%20Project%20Tasks%20Timeline/Time_Effort_Milestone.xlsx)
 
