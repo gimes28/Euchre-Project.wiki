@@ -52,7 +52,7 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 [Gabe Imes Self-Assessment Essay](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/7.%20Self%20Assessment%20and%20Contract/Self%20Assessment%20-%20%20Gabriel%20Imes.docx)
 
-[Travis Hurst Self-Assessment Essay]()
+[Travis Hurst Self-Assessment Essay](https://github.com/gimes28/Euchre-Project/blob/main/7.%20Self%20Assessment%20and%20Contract/Travis%20Hurst%20-%20Self%20Assessment%20%236.docx)
 
 [Simon Feist Self-Assessment Essay]()
 
