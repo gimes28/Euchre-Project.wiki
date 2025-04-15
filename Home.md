@@ -30,6 +30,13 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ### Overview
 
+When specifying the User Interface for our web-based application we knew the most important aspect would be having a snapshot of the current game state which we would use to make our card predictions. This was accomplished by sending a JSON package to the backend which could be quickly ran through our assessment algorithms and then displayed to the User by the card ratings. 
+
+1. The overall layout was then made to be the game board which would take up much of the available screen and contain all the game interactions and have the player choices displayed inside. The game cards for each player would be displayed and updated for each trick within the round.  Next we implemented tooltips which would open modal dialogs for each section and give new Users information on how the game is played and what each section means to them. This was then updated to be toggleable for more experienced players.
+2. There was a top toolbar which would contain setting toggles for the User, also included were: login, user profile creation, an about page, to-dos which were useful for development, and an admin page which could be accessed and show data which we had collected from games played.
+3. Finally, we had the bottom and right-hand panels. The right-hand panels showed previous tricks in each round and showed what card each player had played for previous tricks and the outcome of that trick. The bottom right showed the “Kitty” or cards not included in players hands that would be used for Trump suit selection. The bottom left panels would show the current Trump suit as well as the score of the current game.
+
+
 ## 3. Test Plan and Results
 
 [Test Plan Specifications](https://github.com/gimes28/Euchre-Project/blob/Test-Manual-Play/10.%20Test%20Plan/Test%20Plan.docx)
