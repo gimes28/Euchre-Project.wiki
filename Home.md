@@ -70,7 +70,7 @@ When specifying the User Interface for our web-based application we knew the mos
 
 [Travis Hurst Self-Assessment Essay](https://github.com/gimes28/Euchre-Project/blob/main/7.%20Self%20Assessment%20and%20Contract/Travis%20Hurst%20-%20Self%20Assessment%20%236.docx)
 
-[Simon Feist Self-Assessment Essay]()
+[Simon Feist Self-Assessment Essay](https://github.com/gimes28/Euchre-Project/blob/main/7.%20Self%20Assessment%20and%20Contract/Final%20Self%20Assessment%20-%20Simon%20Feist.pdf)
 
 ## 8. Summary of Hours and Justification
 
