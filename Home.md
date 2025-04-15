@@ -30,6 +30,8 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ### Overview
 
+[Game UI](https://github.com/gimes28/Euchre-Project/blob/main/3.%20User%20Stories%20Design%20Diagrams/Game_UI_3_25.png)
+
 When specifying the User Interface for our web-based application we knew the most important aspect would be having a snapshot of the current game state which we would use to make our card predictions. This was accomplished by sending a JSON package to the backend which could be quickly ran through our assessment algorithms and then displayed to the User by the card ratings. 
 
 1. The overall layout was then made to be the game board which would take up much of the available screen and contain all the game interactions and have the player choices displayed inside. The game cards for each player would be displayed and updated for each trick within the round.  Next we implemented tooltips which would open modal dialogs for each section and give new Users information on how the game is played and what each section means to them. This was then updated to be toggleable for more experienced players.
