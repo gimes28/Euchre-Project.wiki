@@ -23,7 +23,7 @@ Our project is a Euchre game web application designed to enhance the user gamepl
 
 ## 2. User Interface Specification
 
-[High level Specification] (https://github.com/gimes28/Euchre-Project/blob/main/3.%20User%20Stories%20Design%20Diagrams/Design_Diagrams/D2_Diagram.png)
+[High level Specification](https://github.com/gimes28/Euchre-Project/blob/main/3.%20User%20Stories%20Design%20Diagrams/Design_Diagrams/D2_Diagram.png)
 
 ## 3. Test Plan and Results
 
